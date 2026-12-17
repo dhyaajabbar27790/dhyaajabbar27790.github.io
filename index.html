@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ===================================================== -->
+  <!-- 🔑 وسم التحقق من Google Search Console                 -->
+  <!-- الصق الوسم الذي تعطيك إياه جوجل مكان السطر التالي      -->
+  <!-- مثال: <meta name="google-site-verification" content="abc123..."> -->
+  <!-- ===================================================== -->
+  <!-- <meta name="google-site-verification" content="ضع_رمز_التحقق_هنا" /> -->
+
+  <!-- عنوان الصفحة ووصفها في نتائج البحث -->
+  <title>مؤسسة أسس الحضارة للتنمية المستدامة | Usos Alhadhara</title>
+  <meta name="description" content="مؤسسة أسس الحضارة للتنمية المستدامة - مؤسسة غير حكومية وغير ربحية في العراق تعمل في خدمة المجتمع والتعليم والتنمية المستدامة والحلول التقنية.">
+  <meta name="keywords" content="أسس الحضارة, Usos Alhadhara, مؤسسة غير حكومية, منظمة غير ربحية, العراق, النجف, تنمية مستدامة">
+  <meta name="robots" content="index, follow">
+
+  <!-- ضع هنا الرابط النهائي لموقعك بعد النشر -->
+  <!-- <link rel="canonical" href="https://usos-alhadhara.github.io/"> -->
+
+  <!-- بيانات المشاركة على مواقع التواصل -->
+  <meta property="og:title" content="مؤسسة أسس الحضارة للتنمية المستدامة">
+  <meta property="og:description" content="مؤسسة غير حكومية وغير ربحية تعمل في خدمة المجتمع والتنمية المستدامة.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_IQ">
+
+  <!-- أيقونة الموقع (مضمّنة، لا تحتاج ملفاً خارجياً) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312324a'/%3E%3Cpath d='M14 46h36M18 46V30m10 16V24m8 22V24m10 22V30M12 26l20-12 20 12' stroke='%23ffffff' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- الخط العربي من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ================= الألوان الأساسية (غيّرها من هنا) ================= */
+    :root {
+      --navy: #12324a;        /* الكحلي الأساسي */
+      --navy-dark: #0b2233;
+      --green: #2f7d5b;       /* الأخضر الهادئ */
+      --green-light: #e8f3ee;
+      --bg: #f5f7f8;          /* الرمادي الفاتح */
+      --white: #ffffff;
+      --text: #1f2d38;
+      --muted: #5b6b77;
+      --border: #e3e8ec;
+      --radius: 16px;
+      --shadow: 0 6px 24px rgba(18, 50, 74, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+    body {
+      font-family: 'Cairo', 'Tahoma', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.9;
+      font-size: 16px;
+    }
+    a { color: var(--green); text-decoration: none; }
+    .container { width: min(1120px, 92%); margin-inline: auto; }
+    section { padding: 80px 0; }
+    .section-title { text-align: center; margin-bottom: 48px; }
+    .section-title span {
+      display: inline-block; color: var(--green); font-weight: 700;
+      font-size: .9rem; margin-bottom: 6px;
+    }
+    .section-title h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); color: var(--navy); font-weight: 800; }
+    .section-title p { color: var(--muted); max-width: 640px; margin: 10px auto 0; }
+
+    /* ================= الشريط العلوي ================= */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .logo { display: flex; align-items: center; gap: 10px; color: var(--navy); font-weight: 800; font-size: 1.25rem; }
+    .logo-mark {
+      width: 40px; height: 40px; border-radius: 10px; background: var(--navy);
+      display: grid; place-items: center;
+    }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { color: var(--text); font-weight: 600; font-size: .95rem; transition: color .2s; }
+    .nav-links a:hover { color: var(--green); }
+    .menu-btn {
+      display: none; background: none; border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 10px; cursor: pointer;
+    }
+
+    /* ================= القسم الرئيسي ================= */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 60%, #154a3a 100%);
+      color: var(--white); padding: 110px 0 100px; position: relative; overflow: hidden;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: auto -120px -160px auto;
+      width: 420px; height: 420px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(47,125,91,.45), transparent 70%);
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 720px; }
+    .badge {
+      display: inline-block; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2);
+      padding: 4px 14px; border-radius: 999px; font-size: .85rem; margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.4; font-weight: 800; margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; color: #d6e2ea; margin-bottom: 32px; }
+    .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 12px 28px; border-radius: 12px;
+      font-weight: 700; transition: transform .2s, background .2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--green); color: var(--white); }
+    .btn-primary:hover { background: #276b4d; }
+    .btn-outline { border: 1.5px solid rgba(255,255,255,.5); color: var(--white); }
+
+    /* ================= عن المؤسسة ================= */
+    .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; }
+    .about-text p { color: var(--muted); margin-bottom: 14px; font-size: 1.05rem; }
+    .about-text strong { color: var(--navy); }
+    .info-card {
+      background: var(--bg); border-radius: var(--radius); padding: 28px;
+      border: 1px solid var(--border);
+    }
+    .info-row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--border); }
+    .info-row:last-child { border-bottom: none; }
+    .info-row span { color: var(--muted); }
+    .info-row b { color: var(--navy); text-align: left; }
+
+    /* ================= الأهداف ================= */
+    .goals { background: var(--bg); }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+    .card {
+      background: var(--white); border-radius: var(--radius); padding: 30px 24px;
+      box-shadow: var(--shadow); border: 1px solid var(--border);
+      transition: transform .25s, box-shadow .25s;
+    }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 12px 32px rgba(18,50,74,.12); }
+    .icon {
+      width: 56px; height: 56px; border-radius: 14px; background: var(--green-light);
+      display: grid; place-items: center; margin-bottom: 18px;
+    }
+    .icon svg { width: 28px; height: 28px; stroke: var(--green); }
+    .card h3 { color: var(--navy); font-size: 1.15rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: .95rem; }
+
+    /* ================= سياسة الخصوصية ================= */
+    .privacy-box {
+      max-width: 860px; margin-inline: auto; background: var(--white);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      padding: clamp(24px, 4vw, 44px); box-shadow: var(--shadow);
+    }
+    .privacy-box .updated { color: var(--muted); font-size: .9rem; margin-bottom: 20px; }
+    .privacy-box h3 {
+      color: var(--navy); font-size: 1.1rem; margin: 26px 0 8px;
+      padding-right: 12px; border-right: 4px solid var(--green);
+    }
+    .privacy-box p, .privacy-box li { color: var(--muted); }
+    .privacy-box ul { padding-right: 22px; margin-top: 6px; }
+    .privacy-box li { margin-bottom: 6px; }
+
+    /* ================= تواصل معنا ================= */
+    .contact { background: var(--bg); }
+    .contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; max-width: 760px; margin-inline: auto; }
+    .contact-item {
+      background: var(--white); border-radius: var(--radius); padding: 28px;
+      border: 1px solid var(--border); text-align: center; box-shadow: var(--shadow);
+    }
+    .contact-item .icon { margin: 0 auto 14px; }
+    .contact-item h3 { color: var(--navy); font-size: 1.05rem; }
+    .contact-item a, .contact-item p { font-weight: 700; direction: ltr; display: inline-block; word-break: break-all; }
+    .contact-item p { direction: rtl; color: var(--text); }
+
+    /* ================= التذييل ================= */
+    footer { background: var(--navy-dark); color: #b9c7d1; padding: 34px 0; text-align: center; font-size: .92rem; }
+    footer nav { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 12px; }
+    footer nav a { color: #dbe5ec; }
+    footer nav a:hover { color: var(--white); }
+
+    /* ================= التجاوب مع الشاشات ================= */
+    @media (max-width: 960px) {
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .menu-btn { display: block; }
+      .nav-links {
+        display: none; position: absolute; top: 72px; right: 0; left: 0;
+        flex-direction: column; gap: 0; background: var(--white);
+        border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { display: block; padding: 14px 6%; border-top: 1px solid var(--border); }
+      section { padding: 60px 0; }
+      .hero { padding: 80px 0 70px; }
+    }
+    @media (max-width: 540px) {
+      .cards, .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= الشريط العلوي ================= -->
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <span class="logo-mark">
+          <svg width="24" height="24" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 50h44M16 50V32m11 18V28m10 22V28m11 22V32M8 28l24-14 24 14"/></svg>
+        </span>
+        أسس الحضارة
+      </a>
+      <button class="menu-btn" aria-label="القائمة" onclick="document.getElementById('navLinks').classList.toggle('open')">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#12324a" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">عن المؤسسة</a></li>
+        <li><a href="#goals">أهدافنا</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+        <li><a href="#privacy">سياسة الخصوصية</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= القسم الرئيسي (Hero) ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <span class="badge">مؤسسة غير حكومية · غير ربحية</span>
+        <h1>نبني أسس الحضارة<br>بخدمة الإنسان والمجتمع</h1>
+        <p>مؤسسة أسس الحضارة للتنمية المستدامة تعمل على تمكين الأفراد وتطوير المجتمع من خلال مبادرات تعليمية وتنموية وتقنية تصنع أثراً حقيقياً ومستداماً.</p>
+        <div class="btns">
+          <a href="#about" class="btn btn-primary">تعرّف علينا</a>
+          <a href="#contact" class="btn btn-outline">تواصل معنا</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= عن المؤسسة ================= -->
+    <section id="about">
+      <div class="container">
+        <div class="section-title">
+          <span>من نحن</span>
+          <h2>عن مؤسسة أسس الحضارة</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <!-- عدّل نص التعريف من هنا -->
+            <p><strong>مؤسسة أسس الحضارة للتنمية المستدامة</strong> مؤسسة عراقية غير حكومية وغير ربحية، مسجّلة رسمياً ومقرها محافظة النجف الأشرف.</p>
+            <p>نؤمن بأن نهضة المجتمعات تبدأ من الإنسان، لذلك نعمل على تنفيذ برامج ومشاريع في مجالات التعليم، وبناء القدرات، والعمل الإنساني، والتحول الرقمي، بالشراكة مع المتطوعين والمؤسسات المحلية والدولية.</p>
+            <p>كما تطوّر المؤسسة تطبيقات وحلولاً رقمية تخدم أهدافها المجتمعية، وتُنشر عبر متجر Google Play.</p>
+          </div>
+          <div class="info-card">
+            <!-- بيانات المؤسسة الرسمية - عدّلها أو احذف ما لا تريد عرضه -->
+            <div class="info-row"><span>الاسم الرسمي</span><b>مؤسسة أسس الحضارة للتنمية المستدامة</b></div>
+            <div class="info-row"><span>الاسم بالإنجليزية</span><b>Usos Alhadhara Foundation</b></div>
+            <div class="info-row"><span>نوع المؤسسة</span><b>غير حكومية · غير ربحية</b></div>
+            <div class="info-row"><span>رقم التسجيل</span><b>1SD2604033</b></div>
+            <div class="info-row"><span>المقر</span><b>النجف الأشرف - العراق</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= الأهداف والأنشطة ================= -->
+    <section class="goals" id="goals">
+      <div class="container">
+        <div class="section-title">
+          <span>مجالات عملنا</span>
+          <h2>أهدافنا وأنشطتنا</h2>
+          <p>نركّز جهودنا على مجالات تصنع فرقاً ملموساً في حياة الناس.</p>
+        </div>
+        <div class="cards">
+          <!-- البطاقة 1 -->
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 7-6.5 7-11a7 7 0 0 0-14 0c0 4.5 3 8 7 11z"/><path d="M12 8v6M9 11h6"/></svg></div>
+            <h3>التنمية المستدامة</h3>
+            <p>مشاريع تنموية طويلة الأمد تحافظ على الموارد وتحسّن جودة الحياة.</p>
+          </div>
+          <!-- البطاقة 2 -->
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
+            <h3>التعليم وبناء القدرات</h3>
+            <p>ورش وبرامج تدريبية تمكّن الشباب وتطوّر مهاراتهم العلمية والمهنية.</p>
+          </div>
+          <!-- البطاقة 3 -->
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+            <h3>الحلول الرقمية</h3>
+            <p>تطوير تطبيقات وأدوات تقنية تخدم المجتمع وتسهّل الوصول إلى الخدمات.</p>
+          </div>
+          <!-- البطاقة 4 -->
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5"/></svg></div>
+            <h3>العمل المجتمعي والإنساني</h3>
+            <p>مبادرات تطوعية وإنسانية لدعم الأسر والفئات الأكثر احتياجاً.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= سياسة الخصوصية (مهم لـ Google Play) ================= -->
+    <!-- رابط هذا القسم للاستخدام في Play Console: https://رابط-موقعك/#privacy -->
+    <section id="privacy">
+      <div class="container">
+        <div class="section-title">
+          <span>Privacy Policy</span>
+          <h2>سياسة الخصوصية</h2>
+        </div>
+        <div class="privacy-box">
+          <!-- حدّث التاريخ عند تعديل السياسة -->
+          <p class="updated">تاريخ السريان وآخر تحديث: 17 كانون الأول 2026</p>
+          <p>توضّح هذه السياسة كيفية تعامل <strong>مؤسسة أسس الحضارة للتنمية المستدامة</strong> مع بيانات مستخدمي تطبيقاتها المنشورة على متجر Google Play وموقعها الإلكتروني. باستخدامك لتطبيقاتنا فإنك توافق على ما ورد في هذه السياسة.</p>
+
+          <h3>1. البيانات التي نجمعها</h3>
+          <ul>
+            <li><b>بيانات تقدّمها أنت:</b> مثل الاسم أو البريد الإلكتروني أو رقم الهاتف عند التسجيل أو التواصل معنا، وذلك فقط عند الحاجة لتقديم الخدمة.</li>
+            <li><b>بيانات الاستخدام:</b> معلومات تقنية عامة مثل نوع الجهاز وإصدار النظام وتقارير الأعطال، تُستخدم لتحسين أداء التطبيق.</li>
+            <li>لا نجمع أي بيانات حساسة أو بيانات مالية، ولا نصل إلى الموقع الجغرافي أو الكاميرا أو جهات الاتصال إلا بإذن صريح منك ولغرض واضح داخل التطبيق.</li>
+          </ul>
+
+          <h3>2. كيف نستخدم البيانات</h3>
+          <ul>
+            <li>تشغيل التطبيق وتقديم خدماته وتحسينها.</li>
+            <li>الرد على استفساراتك وطلبات الدعم.</li>
+            <li>حماية التطبيق ومنع إساءة الاستخدام.</li>
+          </ul>
+
+          <h3>3. مشاركة البيانات</h3>
+          <p>لا نبيع بياناتك ولا نؤجّرها ولا نشاركها مع أي طرف ثالث لأغراض تجارية أو إعلانية. قد تُعالَج بعض البيانات التقنية عبر مزوّدي خدمات موثوقين (مثل خدمات Google Firebase) لغرض تشغيل التطبيق فقط، ووفق سياسات الخصوصية الخاصة بهم. ولا نكشف عن أي بيانات إلا إذا طلب القانون ذلك.</p>
+
+          <h3>4. حماية البيانات والاحتفاظ بها</h3>
+          <p>نستخدم وسائل حماية تقنية مناسبة، منها تشفير البيانات أثناء نقلها، ونحتفظ بالبيانات فقط للمدة اللازمة لتقديم الخدمة، ثم تُحذف.</p>
+
+          <h3>5. حقوقك</h3>
+          <ul>
+            <li>الاطلاع على بياناتك الشخصية المحفوظة لدينا.</li>
+            <li>طلب تصحيح بياناتك أو تحديثها.</li>
+            <li><b>طلب حذف حسابك وبياناتك نهائياً</b> عبر مراسلتنا على البريد أدناه، وسننفذ الطلب خلال مدة أقصاها 30 يوماً.</li>
+            <li>سحب موافقتك على أي أذونات في أي وقت من إعدادات جهازك.</li>
+          </ul>
+
+          <h3>6. خصوصية الأطفال</h3>
+          <p>تطبيقاتنا غير موجّهة للأطفال دون سن 13 عاماً، ولا نجمع بياناتهم عن قصد. إذا علمنا بجمع بيانات طفل فسنحذفها فوراً.</p>
+
+          <h3>7. التعديلات على السياسة</h3>
+          <p>قد نحدّث هذه السياسة من وقت لآخر، وسيُنشر أي تعديل في هذه الصفحة مع تحديث تاريخ السريان.</p>
+
+          <h3>8. التواصل بخصوص الخصوصية</h3>
+          <p>لأي سؤال أو طلب يتعلق ببياناتك: <a href="mailto:usos.alhadhara@gmail.com">usos.alhadhara@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= تواصل معنا ================= -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-title">
+          <span>نسعد بتواصلك</span>
+          <h2>تواصل معنا</h2>
+          <p>لأي استفسار أو شراكة أو تطوع، راسلنا وسنرد عليك في أقرب وقت.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
+            <h3>البريد الإلكتروني</h3>
+            <!-- البريد الرسمي -->
+            <a href="mailto:usos.alhadhara@gmail.com">usos.alhadhara@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <h3>العنوان</h3>
+            <!-- عدّل العنوان التفصيلي إن أردت -->
+            <p>النجف الأشرف - العراق</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= التذييل ================= -->
+  <footer>
+    <div class="container">
+      <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#about">عن المؤسسة</a>
+        <a href="#goals">أهدافنا</a>
+        <a href="#privacy">سياسة الخصوصية</a>
+        <a href="#contact">تواصل معنا</a>
+      </nav>
+      <p>جميع الحقوق محفوظة — مؤسسة أسس الحضارة © 2026</p>
+    </div>
+  </footer>
+
+  <!-- إغلاق قائمة الجوال عند الضغط على أي رابط -->
+  <script>
+    document.querySelectorAll('#navLinks a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        document.getElementById('navLinks').classList.remove('open');
+      });
+    });
+  </script>
+</body>
+</html>
